@@ -1,0 +1,22 @@
+flowchart TB
+    subgraph REPO["Repositorio KaAdoptaApp (github.com/randyma01/KaAdoptaApp)"]
+        subgraph FE["frontend/ (Next.js 16 + Tailwind + shadcn/ui)"]
+            FE_APP["app/ (Rutas SSR catálogo y CSR paneles)"]
+            FE_CMP["components/ (shadcn/ui y componentes dominio)"]
+            FE_LIB["lib/ (Cliente HTTP, tipos TS, validadores)"]
+        end
+
+        subgraph BE["backend/ (Django 5.1 + DRF)"]
+            BE_CORE["config/ (Settings, URLs, Celery, JWT)"]
+            BE_APPS["apps/ (users, pets, matchmaking, adoptions, clinical, followups, support)"]
+            BE_AUD["audit/ (Middleware y signals de bitácoras)"]
+        end
+
+        subgraph INFRA["infra/ (Docker & CI/CD)"]
+            DK["docker-compose.yml + Dockerfiles + Nginx"]
+            GH[".github/workflows/ (Lint, Tests, Build)"]
+        end
+    end
+
+    FE_APP --> FE_CMP & FE_LIB
+    FE_LIB -->|"REST HTTPS"| BE_CORE --> BE_APPS --> BE_AUD

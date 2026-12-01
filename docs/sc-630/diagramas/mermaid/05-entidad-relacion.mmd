@@ -1,0 +1,105 @@
+erDiagram
+    USUARIOS ||--o| PERFILES_ADOPTANTE : tiene
+    USUARIOS ||--o| ENTIDADES_ACREDITADAS : representa
+    ENTIDADES_ACREDITADAS ||--o{ MASCOTAS : publica
+    MASCOTAS ||--|| EXPEDIENTES_CLINICOS : posee
+    EXPEDIENTES_CLINICOS ||--o{ REGISTROS_MEDICOS : contiene
+    USUARIOS ||--o{ SOLICITUDES_ADOPCION : envia
+    MASCOTAS ||--o{ SOLICITUDES_ADOPCION : recibe
+    SOLICITUDES_ADOPCION ||--o| ADOPCIONES : formaliza
+    ADOPCIONES ||--o{ SEGUIMIENTOS_POST_ADOPCION : programa
+    USUARIOS ||--o{ REPORTES_ABANDONO : reporta
+    USUARIOS ||--o{ AUDIT_LOGS : registra
+
+    USUARIOS {
+        bigint id PK
+        varchar cedula UK
+        varchar nombre_completo
+        varchar correo UK
+        varchar password_hash
+        varchar rol
+        boolean verificado
+        timestamp creado_en
+    }
+    PERFILES_ADOPTANTE {
+        bigint id PK
+        bigint usuario_id FK
+        varchar tipo_vivienda
+        int metros_cuadrados
+        int horas_disponibles
+        boolean convive_menores
+    }
+    ENTIDADES_ACREDITADAS {
+        bigint id PK
+        bigint usuario_id FK
+        varchar tipo_entidad
+        varchar cedula_juridica_o_codigo UK
+        varchar estado_acreditacion
+    }
+    MASCOTAS {
+        bigint id PK
+        bigint entidad_id FK
+        varchar nombre
+        varchar especie
+        varchar tamano
+        int edad_meses
+        varchar provincia
+        varchar estado_adopcion
+        varchar slug_compartible UK
+    }
+    EXPEDIENTES_CLINICOS {
+        bigint id PK
+        bigint mascota_id FK
+        bigint custodio_actual_id FK
+        boolean castrado
+        boolean vacunado
+        boolean desparasitado
+        timestamp transferido_en
+    }
+    REGISTROS_MEDICOS {
+        bigint id PK
+        bigint expediente_id FK
+        varchar tipo_procedimiento
+        date fecha_aplicacion
+        varchar url_comprobante
+    }
+    SOLICITUDES_ADOPCION {
+        bigint id PK
+        bigint adoptante_id FK
+        bigint mascota_id FK
+        decimal puntaje_afinidad
+        varchar estado
+        timestamp creado_en
+    }
+    ADOPCIONES {
+        bigint id PK
+        bigint solicitud_id FK
+        date fecha_entrega
+        boolean compromiso_aceptado
+    }
+    SEGUIMIENTOS_POST_ADOPCION {
+        bigint id PK
+        bigint adopcion_id FK
+        int hito_dias
+        varchar url_evidencia
+        varchar estado_revision
+        date fecha_limite
+    }
+    REPORTES_ABANDONO {
+        bigint id PK
+        bigint usuario_id FK
+        varchar ubicacion
+        text descripcion
+        varchar estado
+    }
+    AUDIT_LOGS {
+        bigint id PK
+        bigint usuario_id FK
+        varchar tabla_afectada
+        bigint registro_id
+        varchar accion
+        json datos_anteriores
+        json datos_nuevos
+        varchar ip_origen
+        timestamp creado_en
+    }

@@ -1,0 +1,550 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1020" width="1600" height="1020" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, Helvetica, Arial, sans-serif">
+  <defs>
+    <!-- Soft Drop Shadow -->
+    <filter id="shadow" x="-6%" y="-6%" width="114%" height="118%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0F172A" flood-opacity="0.08"/>
+    </filter>
+    <!-- Arrow Markers -->
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0284C7"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+    </marker>
+    <marker id="arrow-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7C3AED"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#D97706"/>
+    </marker>
+    <marker id="arrow-indigo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#4F46E5"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect x="0" y="0" width="1600" height="1020" fill="#FFFFFF"/>
+
+  <!-- ================= HEADER ================= -->
+  <rect x="0" y="0" width="1600" height="84" fill="#F8FAFC"/>
+  <line x1="0" y1="84" x2="1600" y2="84" stroke="#E2E8F0" stroke-width="1.5"/>
+  <!-- Brand Mark -->
+  <rect x="36" y="20" width="44" height="44" rx="10" fill="#1B6B50"/>
+  <g transform="translate(46, 30)" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="12" cy="5" r="2.2"/>
+    <circle cx="5.5" cy="9.5" r="2"/>
+    <circle cx="18.5" cy="9.5" r="2"/>
+    <path d="M7 18.5c0-3 2.2-5.5 5-5.5s5 2.5 5 5.5c0 1.4-1.1 2.5-2.5 2.5h-5C8.1 21 7 19.9 7 18.5z"/>
+  </g>
+  <text x="94" y="42" font-size="22" font-weight="700" fill="#0F172A">Diagrama de Infraestructura — KàAdopta Mascotas</text>
+  <text x="94" y="64" font-size="13" fill="#475569">Arquitectura Cloud Unificada (DigitalOcean VPC + Cloudflare WAF) · Cumplimiento Ley N.° 8968 · Disponibilidad ≥ 99,5% · RTO &lt; 4 h</text>
+  <rect x="1312" y="24" width="252" height="36" rx="18" fill="#1B6B50"/>
+  <text x="1438" y="47" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">DN01 · Sección 4.6.5 · Grupo G16</text>
+
+  <!-- ================= ZONE 1: PUBLIC INTERNET ================= -->
+  <rect x="36" y="102" width="248" height="580" rx="14" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <rect x="52" y="114" width="216" height="26" rx="6" fill="#E2E8F0"/>
+  <text x="160" y="131" font-size="11.5" font-weight="700" fill="#334155" text-anchor="middle" letter-spacing="0.5">ZONA PÚBLICA (INTERNET)</text>
+
+  <!-- Card: Usuarios Web y Móvil -->
+  <g filter="url(#shadow)">
+    <rect x="54" y="162" width="212" height="122" rx="12" fill="#FFFFFF" stroke="#0284C7" stroke-width="1.8"/>
+    <rect x="54" y="162" width="212" height="30" rx="12" fill="#0284C7"/>
+    <rect x="54" y="180" width="212" height="12" fill="#0284C7"/>
+    <!-- Icon: Users / Devices -->
+    <g transform="translate(66, 168)" stroke="#FFFFFF" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="1" y="2" width="12" height="9" rx="1.5"/>
+      <line x1="4" y1="14" x2="10" y2="14"/>
+      <rect x="15" y="4" width="6" height="10" rx="1"/>
+    </g>
+    <text x="96" y="182" font-size="12.5" font-weight="700" fill="#FFFFFF">Usuarios Web / Móvil</text>
+    <text x="160" y="213" font-size="12" font-weight="600" fill="#0F172A" text-anchor="middle">Adoptantes · Albergues</text>
+    <text x="160" y="232" font-size="12" font-weight="600" fill="#0F172A" text-anchor="middle">Clínicas Vet · Admin</text>
+    <rect x="78" y="246" width="164" height="24" rx="12" fill="#E0F2FE"/>
+    <text x="160" y="262" font-size="11" font-weight="600" fill="#0369A1" text-anchor="middle">Navegador Mobile First</text>
+  </g>
+
+  <!-- Card: Redes Sociales -->
+  <g filter="url(#shadow)">
+    <rect x="54" y="330" width="212" height="118" rx="12" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.8"/>
+    <rect x="54" y="330" width="212" height="30" rx="12" fill="#2563EB"/>
+    <rect x="54" y="348" width="212" height="12" fill="#2563EB"/>
+    <!-- Icon: Share -->
+    <g transform="translate(66, 336)" stroke="#FFFFFF" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="15" cy="4" r="2.5"/>
+      <circle cx="4" cy="9" r="2.5"/>
+      <circle cx="15" cy="14" r="2.5"/>
+      <line x1="6.3" y1="7.9" x2="12.7" y2="5.1"/>
+      <line x1="6.3" y1="10.1" x2="12.7" y2="12.9"/>
+    </g>
+    <text x="96" y="350" font-size="12.5" font-weight="700" fill="#FFFFFF">Difusión Social (RF-06)</text>
+    <text x="160" y="382" font-size="12" font-weight="600" fill="#0F172A" text-anchor="middle">Facebook · WhatsApp</text>
+    <text x="160" y="400" font-size="12" font-weight="600" fill="#0F172A" text-anchor="middle">Telegram</text>
+    <rect x="74" y="413" width="172" height="22" rx="11" fill="#DBEAFE"/>
+    <text x="160" y="428" font-size="10.8" font-weight="600" fill="#1D4ED8" text-anchor="middle">Vistas Previas Open Graph</text>
+  </g>
+
+  <!-- Card: Correo Transaccional -->
+  <g filter="url(#shadow)">
+    <rect x="54" y="518" width="212" height="118" rx="12" fill="#FFFFFF" stroke="#D97706" stroke-width="1.8"/>
+    <rect x="54" y="518" width="212" height="30" rx="12" fill="#D97706"/>
+    <rect x="54" y="536" width="212" height="12" fill="#D97706"/>
+    <!-- Icon: Mail -->
+    <g transform="translate(66, 525)" stroke="#FFFFFF" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="1" y="2" width="18" height="13" rx="2"/>
+      <path d="M2 3l8 6 8-6"/>
+    </g>
+    <text x="96" y="538" font-size="12.5" font-weight="700" fill="#FFFFFF">Correo Transaccional</text>
+    <text x="160" y="570" font-size="12" font-weight="600" fill="#0F172A" text-anchor="middle">Resend / Brevo (API)</text>
+    <text x="160" y="589" font-size="11.5" fill="#475569" text-anchor="middle">Alertas 30, 90 y 180 días</text>
+    <rect x="80" y="601" width="160" height="22" rx="11" fill="#FEF3C7"/>
+    <text x="160" y="616" font-size="10.8" font-weight="600" fill="#B45309" text-anchor="middle">HTTPS / TLS · Estados</text>
+  </g>
+
+  <!-- ================= ZONE 2: SECURITY PERIMETER ================= -->
+  <rect x="318" y="102" width="214" height="580" rx="14" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.8" stroke-dasharray="6,4"/>
+  <rect x="332" y="114" width="186" height="26" rx="6" fill="#FDE68A"/>
+  <text x="425" y="131" font-size="11.5" font-weight="700" fill="#92400E" text-anchor="middle" letter-spacing="0.5">SEGURIDAD PERIMETRAL</text>
+
+  <!-- Card: Cloudflare WAF -->
+  <g filter="url(#shadow)">
+    <rect x="334" y="162" width="182" height="158" rx="12" fill="#FFFFFF" stroke="#EA580C" stroke-width="2"/>
+    <rect x="334" y="162" width="182" height="32" rx="12" fill="#EA580C"/>
+    <rect x="334" y="182" width="182" height="12" fill="#EA580C"/>
+    <!-- Icon: Shield -->
+    <g transform="translate(346, 168)" stroke="#FFFFFF" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M9 1L2 4v5c0 4.5 3 8.3 7 9.5 4-1.2 7-5 7-9.5V4L9 1z"/>
+      <path d="M6.2 9.5l2 2 4-4"/>
+    </g>
+    <text x="373" y="183" font-size="12.5" font-weight="700" fill="#FFFFFF">Cloudflare Borde</text>
+    <text x="425" y="216" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">DNS + WAF + DDoS</text>
+    <text x="425" y="236" font-size="11.5" fill="#475569" text-anchor="middle">Certificado SSL / TLS 1.3</text>
+    <text x="425" y="255" font-size="11.5" fill="#475569" text-anchor="middle">Rate Limiting + CDN</text>
+    <rect x="352" y="270" width="146" height="22" rx="11" fill="#FFEDD5"/>
+    <text x="425" y="285" font-size="11" font-weight="600" fill="#C2410C" text-anchor="middle">Puerto 443 · Plan Gratis</text>
+    <text x="425" y="309" font-size="10.5" fill="#64748B" text-anchor="middle">Filtra tráfico malicioso</text>
+  </g>
+
+  <!-- Card: Cloud Firewall -->
+  <g filter="url(#shadow)">
+    <rect x="334" y="366" width="182" height="150" rx="12" fill="#FFFFFF" stroke="#DC2626" stroke-width="2"/>
+    <rect x="334" y="366" width="182" height="32" rx="12" fill="#DC2626"/>
+    <rect x="334" y="386" width="182" height="12" fill="#DC2626"/>
+    <!-- Icon: Firewall/Lock -->
+    <g transform="translate(346, 372)" stroke="#FFFFFF" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="3" y="8" width="12" height="9" rx="2"/>
+      <path d="M5.5 8V5.5a3.5 3.5 0 0 1 7 0V8"/>
+    </g>
+    <text x="373" y="387" font-size="12.5" font-weight="700" fill="#FFFFFF">Cloud Firewall</text>
+    <text x="425" y="420" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">DigitalOcean Firewall</text>
+    <text x="425" y="440" font-size="11.5" fill="#475569" text-anchor="middle">Permite TCP 443 (WAF)</text>
+    <text x="425" y="459" font-size="11.5" fill="#475569" text-anchor="middle">SSH 22 solo CI/CD</text>
+    <rect x="350" y="476" width="150" height="24" rx="12" fill="#FEE2E2"/>
+    <text x="425" y="492" font-size="10.8" font-weight="600" fill="#B91C1C" text-anchor="middle">Bloqueo total otros puertos</text>
+  </g>
+
+  <!-- ================= ZONE 3: DIGITALOCEAN CLOUD VPC ================= -->
+  <rect x="566" y="102" width="998" height="580" rx="16" fill="#F0F9FF" stroke="#0284C7" stroke-width="2.2"/>
+  <!-- Cloud Header Bar -->
+  <rect x="566" y="102" width="998" height="38" rx="16" fill="#0369A1"/>
+  <rect x="566" y="124" width="998" height="16" fill="#0369A1"/>
+  <!-- Icon: Cloud -->
+  <g transform="translate(584, 111)" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M17.5 19H6.5a4.5 4.5 0 0 1-.8-8.9A5.5 5.5 0 0 1 16.4 8.5 3.8 3.8 0 0 1 17.5 19z" transform="scale(0.95) translate(0,-2)"/>
+  </g>
+  <text x="614" y="126" font-size="14" font-weight="700" fill="#FFFFFF">PROVEEDOR CLOUD ÚNICO: DIGITALOCEAN — VPC PRIVADA (10.10.0.0/16)</text>
+  <rect x="1320" y="109" width="228" height="24" rx="12" fill="#0EA5E9"/>
+  <text x="1434" y="125" font-size="11.5" font-weight="600" fill="#FFFFFF" text-anchor="middle">Factura Fija · Sin Cobros Sorpresa</text>
+
+  <!-- SUB-ZONE A: APPLICATION SUBNET (PRODUCTION DROPLET) -->
+  <rect x="586" y="156" width="590" height="508" rx="14" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" stroke-dasharray="6,4"/>
+  <rect x="602" y="168" width="558" height="28" rx="6" fill="#D1FAE5"/>
+  <!-- Icon: Server/Docker -->
+  <g transform="translate(612, 174)" stroke="#065F46" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="1" y="1" width="16" height="6" rx="1.5"/>
+    <rect x="1" y="9" width="16" height="6" rx="1.5"/>
+    <circle cx="4.5" cy="4" r="0.8" fill="#065F46"/>
+    <circle cx="4.5" cy="12" r="0.8" fill="#065F46"/>
+  </g>
+  <text x="638" y="187" font-size="12" font-weight="700" fill="#065F46">NODO PRODUCCIÓN · Droplet Ubuntu 24.04 LTS (2 vCPU · 2–4 GB RAM · Docker Engine)</text>
+
+  <!-- Container 1: Nginx Reverse Proxy -->
+  <g filter="url(#shadow)">
+    <rect x="604" y="214" width="162" height="122" rx="12" fill="#FFFFFF" stroke="#059669" stroke-width="1.8"/>
+    <rect x="604" y="214" width="162" height="30" rx="12" fill="#059669"/>
+    <rect x="604" y="232" width="162" height="12" fill="#059669"/>
+    <!-- Icon: Route -->
+    <g transform="translate(615, 221)" stroke="#FFFFFF" stroke-width="1.8" fill="none" stroke-linecap="round">
+      <circle cx="4" cy="4" r="2"/>
+      <circle cx="14" cy="12" r="2"/>
+      <path d="M6 4h4a2 2 0 0 1 2 2v4"/>
+    </g>
+    <text x="641" y="234" font-size="12" font-weight="700" fill="#FFFFFF">Nginx Proxy</text>
+    <text x="685" y="266" font-size="11.8" font-weight="700" fill="#0F172A" text-anchor="middle">Proxy Inverso</text>
+    <text x="685" y="285" font-size="11" fill="#475569" text-anchor="middle">Enrutamiento Web/API</text>
+    <rect x="626" y="299" width="118" height="22" rx="11" fill="#D1FAE5"/>
+    <text x="685" y="314" font-size="10.8" font-weight="600" fill="#047857" text-anchor="middle">TLS · Puerto 443</text>
+  </g>
+
+  <!-- Container 2: Next.js 16 SSR -->
+  <g filter="url(#shadow)">
+    <rect x="802" y="214" width="168" height="122" rx="12" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.8"/>
+    <rect x="802" y="214" width="168" height="30" rx="12" fill="#0F172A"/>
+    <rect x="802" y="232" width="168" height="12" fill="#0F172A"/>
+    <!-- Icon: Browser Window -->
+    <g transform="translate(813, 221)" stroke="#FFFFFF" stroke-width="1.7" fill="none">
+      <rect x="1" y="1" width="16" height="13" rx="2"/>
+      <line x1="1" y1="5" x2="17" y2="5"/>
+    </g>
+    <text x="838" y="234" font-size="12" font-weight="700" fill="#FFFFFF">Next.js 16 (SSR)</text>
+    <text x="886" y="266" font-size="11.8" font-weight="700" fill="#0F172A" text-anchor="middle">Capa Presentación</text>
+    <text x="886" y="285" font-size="11" fill="#475569" text-anchor="middle">Tailwind + shadcn/ui</text>
+    <rect x="826" y="299" width="120" height="22" rx="11" fill="#F1F5F9"/>
+    <text x="886" y="314" font-size="10.8" font-weight="600" fill="#334155" text-anchor="middle">Node.js · :3000</text>
+  </g>
+
+  <!-- Container 3: Django 5.1 + DRF -->
+  <g filter="url(#shadow)">
+    <rect x="1002" y="214" width="156" height="122" rx="12" fill="#FFFFFF" stroke="#1B6B50" stroke-width="2"/>
+    <rect x="1002" y="214" width="156" height="30" rx="12" fill="#1B6B50"/>
+    <rect x="1002" y="232" width="156" height="12" fill="#1B6B50"/>
+    <!-- Icon: Code/API -->
+    <g transform="translate(1013, 221)" stroke="#FFFFFF" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="5 4 1 8 5 12"/>
+      <polyline points="13 4 17 8 13 12"/>
+      <line x1="10" y1="3" x2="8" y2="13"/>
+    </g>
+    <text x="1038" y="234" font-size="12" font-weight="700" fill="#FFFFFF">Django + DRF</text>
+    <text x="1080" y="266" font-size="11.8" font-weight="700" fill="#0F172A" text-anchor="middle">API REST · Negocio</text>
+    <text x="1080" y="285" font-size="11" fill="#475569" text-anchor="middle">SimpleJWT + RBAC</text>
+    <rect x="1020" y="299" width="120" height="22" rx="11" fill="#DCFCE7"/>
+    <text x="1080" y="314" font-size="10.8" font-weight="600" fill="#166534" text-anchor="middle">Gunicorn · :8000</text>
+  </g>
+
+  <!-- Container 4: Audit & Security Signals -->
+  <g filter="url(#shadow)">
+    <rect x="604" y="400" width="162" height="120" rx="12" fill="#FFFFFF" stroke="#475569" stroke-width="1.8"/>
+    <rect x="604" y="400" width="162" height="30" rx="12" fill="#475569"/>
+    <rect x="604" y="418" width="162" height="12" fill="#475569"/>
+    <!-- Icon: Clipboard/Log -->
+    <g transform="translate(615, 407)" stroke="#FFFFFF" stroke-width="1.7" fill="none" stroke-linecap="round">
+      <rect x="2" y="2" width="13" height="14" rx="2"/>
+      <line x1="5" y1="6" x2="12" y2="6"/>
+      <line x1="5" y1="10" x2="12" y2="10"/>
+      <line x1="5" y1="13" x2="9" y2="13"/>
+    </g>
+    <text x="639" y="420" font-size="12" font-weight="700" fill="#FFFFFF">Auditoría CRUD</text>
+    <text x="685" y="452" font-size="11.8" font-weight="700" fill="#0F172A" text-anchor="middle">Bitácoras Inmutables</text>
+    <text x="685" y="471" font-size="11" fill="#475569" text-anchor="middle">5 Tablas Críticas</text>
+    <rect x="626" y="484" width="118" height="22" rx="11" fill="#F1F5F9"/>
+    <text x="685" y="499" font-size="10.8" font-weight="600" fill="#334155" text-anchor="middle">Ley N.° 8968</text>
+  </g>
+
+  <!-- Container 5: Redis 7 -->
+  <g filter="url(#shadow)">
+    <rect x="802" y="400" width="168" height="120" rx="12" fill="#FFFFFF" stroke="#DC2626" stroke-width="1.8"/>
+    <rect x="802" y="400" width="168" height="30" rx="12" fill="#DC2626"/>
+    <rect x="802" y="418" width="168" height="12" fill="#DC2626"/>
+    <!-- Icon: Layers/Cache -->
+    <g transform="translate(813, 407)" stroke="#FFFFFF" stroke-width="1.7" fill="none" stroke-linejoin="round">
+      <polygon points="9 1 17 5 9 9 1 5 9 1"/>
+      <polyline points="1 9 9 13 17 9"/>
+      <polyline points="1 13 9 17 17 13"/>
+    </g>
+    <text x="839" y="420" font-size="12" font-weight="700" fill="#FFFFFF">Redis 7 (Memoria)</text>
+    <text x="886" y="452" font-size="11.8" font-weight="700" fill="#0F172A" text-anchor="middle">Caché + Broker</text>
+    <text x="886" y="471" font-size="11" fill="#475569" text-anchor="middle">Catálogo (&lt; 2 s) + Cola</text>
+    <rect x="826" y="484" width="120" height="22" rx="11" fill="#FEE2E2"/>
+    <text x="886" y="499" font-size="10.8" font-weight="600" fill="#B91C1C" text-anchor="middle">Red Interna · :6379</text>
+  </g>
+
+  <!-- Container 6: Celery Worker + Beat -->
+  <g filter="url(#shadow)">
+    <rect x="1002" y="400" width="156" height="120" rx="12" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.8"/>
+    <rect x="1002" y="400" width="156" height="30" rx="12" fill="#0D9488"/>
+    <rect x="1002" y="418" width="156" height="12" fill="#0D9488"/>
+    <!-- Icon: Clock/Task -->
+    <g transform="translate(1013, 407)" stroke="#FFFFFF" stroke-width="1.8" fill="none" stroke-linecap="round">
+      <circle cx="8.5" cy="8.5" r="7"/>
+      <polyline points="8.5 4.5 8.5 8.5 11.5 10"/>
+    </g>
+    <text x="1038" y="420" font-size="12" font-weight="700" fill="#FFFFFF">Celery + Beat</text>
+    <text x="1080" y="452" font-size="11.8" font-weight="700" fill="#0F172A" text-anchor="middle">Tareas Programadas</text>
+    <text x="1080" y="471" font-size="11" fill="#475569" text-anchor="middle">Alertas 30 / 90 / 180 d</text>
+    <rect x="1020" y="484" width="120" height="22" rx="11" fill="#CCFBF1"/>
+    <text x="1080" y="499" font-size="10.8" font-weight="600" fill="#0F766E" text-anchor="middle">Worker Asíncrono</text>
+  </g>
+
+  <!-- Docker Network Banner -->
+  <rect x="604" y="556" width="554" height="86" rx="10" fill="#FFFFFF" stroke="#10B981" stroke-width="1.4"/>
+  <rect x="618" y="570" width="154" height="24" rx="12" fill="#059669"/>
+  <text x="695" y="586" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">RED DOCKER AISLADA</text>
+  <text x="786" y="586" font-size="12" font-weight="700" fill="#065F46">kaadopta_net (Bridge Interno)</text>
+  <text x="618" y="612" font-size="11.5" fill="#334155">• Solo el contenedor Nginx recibe tráfico cifrado (443) desde Cloudflare.</text>
+  <text x="618" y="630" font-size="11.5" fill="#334155">• Next.js (:3000), Django (:8000), Redis (:6379) y Celery no se exponen a Internet.</text>
+
+  <!-- SUB-ZONE B: PRIVATE DATA SUBNET -->
+  <rect x="1198" y="156" width="348" height="508" rx="14" fill="#F5F3FF" stroke="#7C3AED" stroke-width="1.8" stroke-dasharray="6,4"/>
+  <rect x="1214" y="168" width="316" height="28" rx="6" fill="#EDE9FE"/>
+  <text x="1372" y="187" font-size="12" font-weight="700" fill="#5B21B6" text-anchor="middle">SUBRED PRIVADA · DATOS AISLADOS</text>
+
+  <!-- Card: Managed MySQL 8.4 LTS -->
+  <g filter="url(#shadow)">
+    <rect x="1216" y="214" width="312" height="148" rx="12" fill="#FFFFFF" stroke="#7C3AED" stroke-width="2"/>
+    <rect x="1216" y="214" width="312" height="32" rx="12" fill="#7C3AED"/>
+    <rect x="1216" y="234" width="312" height="12" fill="#7C3AED"/>
+    <!-- Icon: Database Cylinder -->
+    <g transform="translate(1228, 220)" stroke="#FFFFFF" stroke-width="1.7" fill="none">
+      <ellipse cx="9" cy="4" rx="7" ry="2.8"/>
+      <path d="M2 4v10c0 1.6 3.1 2.8 7 2.8s7-1.2 7-2.8V4"/>
+      <path d="M2 9c0 1.6 3.1 2.8 7 2.8s7-1.2 7-2.8"/>
+    </g>
+    <text x="1256" y="235" font-size="12.5" font-weight="700" fill="#FFFFFF">Managed MySQL 8.4 LTS (InnoDB)</text>
+    <text x="1372" y="270" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">Base de Datos Relacional ACID</text>
+    <text x="1372" y="290" font-size="11.5" fill="#475569" text-anchor="middle">Cifrado AES-256 en reposo · TLS privado</text>
+    <text x="1372" y="309" font-size="11.5" fill="#475569" text-anchor="middle">Sin IP pública · Acceso exclusivo VPC</text>
+    <rect x="1256" y="324" width="232" height="24" rx="12" fill="#EDE9FE"/>
+    <text x="1372" y="340" font-size="11" font-weight="600" fill="#6D28D9" text-anchor="middle">TCP/TLS Puerto 3306 · 10.10.x.x</text>
+  </g>
+
+  <!-- Card: Backups Automáticos -->
+  <g filter="url(#shadow)">
+    <rect x="1216" y="384" width="312" height="96" rx="12" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="1.6"/>
+    <rect x="1216" y="384" width="12" height="96" rx="6" fill="#8B5CF6"/>
+    <rect x="1222" y="384" width="6" height="96" fill="#8B5CF6"/>
+    <!-- Icon: Refresh/Backup -->
+    <g transform="translate(1240, 418)" stroke="#6D28D9" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M3 12a9 9 0 1 0 3-6.7L3 8"/>
+      <polyline points="3 3 3 8 8 8"/>
+    </g>
+    <text x="1276" y="413" font-size="12.5" font-weight="700" fill="#0F172A">Respaldos Automáticos Diarios</text>
+    <text x="1276" y="434" font-size="11.5" fill="#475569">Snapshots cifrados (RQNF-008)</text>
+    <rect x="1276" y="446" width="190" height="22" rx="11" fill="#F3E8FF"/>
+    <text x="1371" y="461" font-size="11" font-weight="600" fill="#6D28D9" text-anchor="middle">Recuperación RTO &lt; 4 horas</text>
+  </g>
+
+  <!-- Card: DigitalOcean Spaces (S3) -->
+  <g filter="url(#shadow)">
+    <rect x="1216" y="502" width="312" height="142" rx="12" fill="#FFFFFF" stroke="#0284C7" stroke-width="2"/>
+    <rect x="1216" y="502" width="312" height="32" rx="12" fill="#0284C7"/>
+    <rect x="1216" y="522" width="312" height="12" fill="#0284C7"/>
+    <!-- Icon: Storage Bucket -->
+    <g transform="translate(1228, 509)" stroke="#FFFFFF" stroke-width="1.8" fill="none" stroke-linejoin="round">
+      <path d="M2 5h14l-1.5 11h-11L2 5z"/>
+      <path d="M5 5V3.5A2.5 2.5 0 0 1 7.5 1h3A2.5 2.5 0 0 1 13 3.5V5"/>
+    </g>
+    <text x="1256" y="523" font-size="12.5" font-weight="700" fill="#FFFFFF">DigitalOcean Spaces (API S3)</text>
+    <text x="1372" y="556" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">Almacenamiento Multimedia (250 GB)</text>
+    <text x="1372" y="576" font-size="11.5" fill="#475569" text-anchor="middle">Fotos de mascotas y Carnés Clínicos PDF</text>
+    <rect x="1244" y="592" width="256" height="24" rx="12" fill="#E0F2FE"/>
+    <text x="1372" y="608" font-size="11" font-weight="600" fill="#0369A1" text-anchor="middle">Bucket Privado · URLs Prefirmadas (15 min)</text>
+    <text x="1372" y="633" font-size="10.5" fill="#64748B" text-anchor="middle">Acceso autenticado vía boto3 / HTTPS</text>
+  </g>
+
+  <!-- ================= BOTTOM LEFT: CI/CD & QUALITY ================= -->
+  <rect x="36" y="708" width="858" height="184" rx="14" fill="#EEF2FF" stroke="#4F46E5" stroke-width="1.8" stroke-dasharray="6,4"/>
+  <rect x="52" y="720" width="368" height="26" rx="6" fill="#E0E7FF"/>
+  <text x="236" y="737" font-size="11.5" font-weight="700" fill="#3730A3" text-anchor="middle" letter-spacing="0.4">PIPELINE CI/CD Y CONTROL DE CALIDAD (IND.5)</text>
+
+  <!-- Card: GitHub + Projects -->
+  <g filter="url(#shadow)">
+    <rect x="54" y="758" width="244" height="116" rx="12" fill="#FFFFFF" stroke="#312E81" stroke-width="1.8"/>
+    <rect x="54" y="758" width="244" height="28" rx="12" fill="#312E81"/>
+    <rect x="54" y="774" width="244" height="12" fill="#312E81"/>
+    <!-- Icon: Git Branch -->
+    <g transform="translate(65, 764)" stroke="#FFFFFF" stroke-width="1.8" fill="none" stroke-linecap="round">
+      <circle cx="4" cy="4" r="2"/>
+      <circle cx="4" cy="13" r="2"/>
+      <circle cx="13" cy="6" r="2"/>
+      <line x1="4" y1="6" x2="4" y2="11"/>
+      <path d="M13 8a4 4 0 0 1-4 4H6"/>
+    </g>
+    <text x="90" y="777" font-size="12" font-weight="700" fill="#FFFFFF">GitHub + Projects</text>
+    <text x="176" y="809" font-size="11.8" font-weight="700" fill="#0F172A" text-anchor="middle">Repo: KaAdoptaApp</text>
+    <text x="176" y="828" font-size="11" fill="#475569" text-anchor="middle">GitFlow (main / develop / feature)</text>
+    <rect x="78" y="841" width="196" height="22" rx="11" fill="#E0E7FF"/>
+    <text x="176" y="856" font-size="10.8" font-weight="600" fill="#3730A3" text-anchor="middle">Issues HU-01..HU-13 · PRs</text>
+  </g>
+
+  <!-- Card: GitHub Actions -->
+  <g filter="url(#shadow)">
+    <rect x="342" y="758" width="246" height="116" rx="12" fill="#FFFFFF" stroke="#4F46E5" stroke-width="1.8"/>
+    <rect x="342" y="758" width="246" height="28" rx="12" fill="#4F46E5"/>
+    <rect x="342" y="774" width="246" height="12" fill="#4F46E5"/>
+    <!-- Icon: Play/Actions -->
+    <g transform="translate(353, 764)" stroke="#FFFFFF" stroke-width="1.8" fill="none" stroke-linejoin="round">
+      <circle cx="8" cy="8" r="7"/>
+      <polygon points="6.5 5 12 8 6.5 11 6.5 5" fill="#FFFFFF"/>
+    </g>
+    <text x="378" y="777" font-size="12" font-weight="700" fill="#FFFFFF">GitHub Actions (CI)</text>
+    <text x="465" y="809" font-size="11.8" font-weight="700" fill="#0F172A" text-anchor="middle">.github/workflows/ci.yml</text>
+    <text x="465" y="828" font-size="11" fill="#475569" text-anchor="middle">ESLint · tsc · Ruff · pytest</text>
+    <rect x="366" y="841" width="198" height="22" rx="11" fill="#E0E7FF"/>
+    <text x="465" y="856" font-size="10.8" font-weight="600" fill="#3730A3" text-anchor="middle">Checks Obligatorios + Build</text>
+  </g>
+
+  <!-- Card: SonarQube / SonarCloud -->
+  <g filter="url(#shadow)">
+    <rect x="632" y="758" width="244" height="116" rx="12" fill="#FFFFFF" stroke="#0284C7" stroke-width="1.8"/>
+    <rect x="632" y="758" width="244" height="28" rx="12" fill="#0284C7"/>
+    <rect x="632" y="774" width="244" height="12" fill="#0284C7"/>
+    <!-- Icon: Check Badge -->
+    <g transform="translate(643, 764)" stroke="#FFFFFF" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="8" cy="8" r="7"/>
+      <path d="M5 8.2l2 2 4-4"/>
+    </g>
+    <text x="668" y="777" font-size="12" font-weight="700" fill="#FFFFFF">SonarQube / Cloud</text>
+    <text x="754" y="809" font-size="11.8" font-weight="700" fill="#0F172A" text-anchor="middle">Quality Gate Automático</text>
+    <text x="754" y="828" font-size="11" fill="#475569" text-anchor="middle">0 Vulns Críticas · OWASP</text>
+    <rect x="656" y="841" width="196" height="22" rx="11" fill="#E0F2FE"/>
+    <text x="754" y="856" font-size="10.8" font-weight="600" fill="#0369A1" text-anchor="middle">Cobertura + Duplicación &lt; 3%</text>
+  </g>
+
+  <!-- ================= BOTTOM RIGHT: STAGING & LOCAL ================= -->
+  <rect x="920" y="708" width="644" height="184" rx="14" fill="#FFFBEB" stroke="#D97706" stroke-width="1.8" stroke-dasharray="6,4"/>
+  <rect x="936" y="720" width="356" height="26" rx="6" fill="#FEF3C7"/>
+  <text x="1114" y="737" font-size="11.5" font-weight="700" fill="#92400E" text-anchor="middle" letter-spacing="0.4">ENTORNOS DE DESARROLLO Y PRUEBAS (STAGING)</text>
+
+  <!-- Card: Docker Local -->
+  <g filter="url(#shadow)">
+    <rect x="938" y="758" width="286" height="116" rx="12" fill="#FFFFFF" stroke="#B45309" stroke-width="1.8"/>
+    <rect x="938" y="758" width="286" height="28" rx="12" fill="#B45309"/>
+    <rect x="938" y="774" width="286" height="12" fill="#B45309"/>
+    <!-- Icon: Laptop -->
+    <g transform="translate(949, 765)" stroke="#FFFFFF" stroke-width="1.7" fill="none">
+      <rect x="2" y="1" width="14" height="9" rx="1.5"/>
+      <line x1="0" y1="13" x2="18" y2="13"/>
+    </g>
+    <text x="976" y="777" font-size="12" font-weight="700" fill="#FFFFFF">Entorno Local (Docker Compose)</text>
+    <text x="1081" y="809" font-size="11.8" font-weight="700" fill="#0F172A" text-anchor="middle">Equipos Desarrollo (Randy / José)</text>
+    <text x="1081" y="828" font-size="11" fill="#475569" text-anchor="middle">Next.js + Django + MySQL + Redis</text>
+    <rect x="984" y="841" width="194" height="22" rx="11" fill="#FEF3C7"/>
+    <text x="1081" y="856" font-size="10.8" font-weight="600" fill="#92400E" text-anchor="middle">Costo $0 USD/mes · Aislado</text>
+  </g>
+
+  <!-- Card: Droplet Staging -->
+  <g filter="url(#shadow)">
+    <rect x="1258" y="758" width="288" height="116" rx="12" fill="#FFFFFF" stroke="#D97706" stroke-width="1.8"/>
+    <rect x="1258" y="758" width="288" height="28" rx="12" fill="#D97706"/>
+    <rect x="1258" y="774" width="288" height="12" fill="#D97706"/>
+    <!-- Icon: Flask/Test -->
+    <g transform="translate(1269, 764)" stroke="#FFFFFF" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M6 2h6M7 2v5l-4 7a1.5 1.5 0 0 0 1.3 2.2h9.4A1.5 1.5 0 0 0 15 14l-4-7V2"/>
+    </g>
+    <text x="1294" y="777" font-size="12" font-weight="700" fill="#FFFFFF">Servidor Pruebas (Staging)</text>
+    <text x="1402" y="809" font-size="11.8" font-weight="700" fill="#0F172A" text-anchor="middle">Droplet DigitalOcean (Rama develop)</text>
+    <text x="1402" y="828" font-size="11" fill="#475569" text-anchor="middle">1 vCPU · 2 GB RAM · Pruebas QA</text>
+    <rect x="1302" y="841" width="200" height="22" rx="11" fill="#FEF3C7"/>
+    <text x="1402" y="856" font-size="10.8" font-weight="600" fill="#92400E" text-anchor="middle">Validación SenTech CR (&lt; 2 s)</text>
+  </g>
+
+  <!-- ================= ARROWS & PROTOCOLS ================= -->
+
+  <!-- Usuarios -> Cloudflare (HTTPS TLS 1.3) -->
+  <path d="M 266 222 L 330 222" stroke="#0284C7" stroke-width="2.4" fill="none" marker-end="url(#arrow-blue)"/>
+  <rect x="271" y="200" width="54" height="17" rx="4" fill="#FFFFFF" stroke="#BAE6FD"/>
+  <text x="298" y="212" font-size="9.5" font-weight="700" fill="#0369A1" text-anchor="middle">TLS 1.3</text>
+
+  <!-- Redes Sociales -> Cloudflare (Open Graph HTTPS) -->
+  <path d="M 266 385 L 298 385 L 298 258 L 330 258" stroke="#0284C7" stroke-width="2" fill="none" marker-end="url(#arrow-blue)"/>
+  <rect x="268" y="314" width="58" height="17" rx="4" fill="#FFFFFF" stroke="#BAE6FD"/>
+  <text x="297" y="326" font-size="9.5" font-weight="700" fill="#0369A1" text-anchor="middle">OG 443</text>
+
+  <!-- Cloudflare -> Cloud Firewall -->
+  <path d="M 425 320 L 425 362" stroke="#EA580C" stroke-width="2.2" fill="none" marker-end="url(#arrow-amber)"/>
+  <rect x="387" y="332" width="76" height="17" rx="4" fill="#FFFFFF" stroke="#FED7AA"/>
+  <text x="425" y="344" font-size="9.5" font-weight="700" fill="#C2410C" text-anchor="middle">HTTPS :443</text>
+
+  <!-- Cloud Firewall -> Nginx Proxy -->
+  <path d="M 516 420 L 548 420 L 548 275 L 600 275" stroke="#0284C7" stroke-width="2.4" fill="none" marker-end="url(#arrow-blue)"/>
+  <rect x="520" y="330" width="56" height="17" rx="4" fill="#FFFFFF" stroke="#BAE6FD"/>
+  <text x="548" y="342" font-size="9.5" font-weight="700" fill="#0369A1" text-anchor="middle">TCP 443</text>
+
+  <!-- Nginx -> Next.js -->
+  <path d="M 766 262 L 798 262" stroke="#059669" stroke-width="2.2" fill="none" marker-end="url(#arrow-green)"/>
+  <text x="782" y="254" font-size="9.5" font-weight="700" fill="#047857" text-anchor="middle">:3000</text>
+
+  <!-- Next.js -> Django (REST Interno) -->
+  <path d="M 970 262 L 998 262" stroke="#059669" stroke-width="2.2" fill="none" marker-end="url(#arrow-green)"/>
+  <text x="984" y="254" font-size="9.5" font-weight="700" fill="#047857" text-anchor="middle">REST</text>
+
+  <!-- Nginx -> Django (Direct /api/v1/*) -->
+  <path d="M 685 336 L 685 358 L 1044 358 L 1044 340" stroke="#059669" stroke-width="1.8" fill="none" marker-end="url(#arrow-green)"/>
+  <rect x="826" y="349" width="84" height="17" rx="4" fill="#FFFFFF" stroke="#A7F3D0"/>
+  <text x="868" y="361" font-size="9.5" font-weight="700" fill="#047857" text-anchor="middle">/api/v1/* :8000</text>
+
+  <!-- Django -> Auditoría -->
+  <path d="M 1020 336 L 1020 374 L 716 374 L 716 396" stroke="#475569" stroke-width="1.6" stroke-dasharray="4,3" fill="none" marker-end="url(#arrow-green)"/>
+
+  <!-- Django -> Redis -->
+  <path d="M 1062 336 L 1062 374 L 886 374 L 886 396" stroke="#059669" stroke-width="2" fill="none" marker-end="url(#arrow-green)"/>
+  <rect x="928" y="365" width="76" height="17" rx="4" fill="#FFFFFF" stroke="#A7F3D0"/>
+  <text x="966" y="377" font-size="9.5" font-weight="700" fill="#047857" text-anchor="middle">Caché / Cola</text>
+
+  <!-- Redis -> Celery -->
+  <path d="M 970 460 L 998 460" stroke="#059669" stroke-width="2.2" fill="none" marker-end="url(#arrow-green)"/>
+
+  <!-- Django -> Managed MySQL (VPC TLS 3306) -->
+  <path d="M 1158 268 L 1212 268" stroke="#7C3AED" stroke-width="2.4" fill="none" marker-end="url(#arrow-purple)"/>
+  <rect x="1161" y="246" width="48" height="17" rx="4" fill="#FFFFFF" stroke="#DDD6FE"/>
+  <text x="1185" y="258" font-size="9.5" font-weight="700" fill="#6D28D9" text-anchor="middle">:3306</text>
+
+  <!-- Celery -> Managed MySQL -->
+  <path d="M 1158 438 L 1185 438 L 1185 314 L 1212 314" stroke="#7C3AED" stroke-width="2" fill="none" marker-end="url(#arrow-purple)"/>
+
+  <!-- Managed MySQL -> Backups -->
+  <path d="M 1372 362 L 1372 380" stroke="#7C3AED" stroke-width="2" stroke-dasharray="4,3" fill="none" marker-end="url(#arrow-purple)"/>
+
+  <!-- Django -> DO Spaces (SDK S3) -->
+  <path d="M 1158 296 L 1174 296 L 1174 566 L 1212 566" stroke="#0284C7" stroke-width="2" fill="none" marker-end="url(#arrow-blue)"/>
+  <rect x="1148" y="520" width="52" height="17" rx="4" fill="#FFFFFF" stroke="#BAE6FD"/>
+  <text x="1174" y="532" font-size="9.5" font-weight="700" fill="#0369A1" text-anchor="middle">SDK S3</text>
+
+  <!-- Celery -> Correo Transaccional (HTTPS API) -->
+  <path d="M 1080 520 L 1080 542 L 548 542 L 548 580 L 270 580" stroke="#D97706" stroke-width="2" fill="none" marker-end="url(#arrow-amber)"/>
+  <rect x="372" y="571" width="110" height="17" rx="4" fill="#FFFFFF" stroke="#FDE68A"/>
+  <text x="427" y="583" font-size="9.5" font-weight="700" fill="#B45309" text-anchor="middle">HTTPS API Correo</text>
+
+  <!-- CI/CD internal arrows -->
+  <path d="M 298 816 L 338 816" stroke="#4F46E5" stroke-width="2.2" fill="none" marker-end="url(#arrow-indigo)"/>
+  <path d="M 588 816 L 628 816" stroke="#4F46E5" stroke-width="2.2" fill="none" marker-end="url(#arrow-indigo)"/>
+
+  <!-- SonarQube / Actions -> Deploy to Production & Staging -->
+  <path d="M 754 758 L 754 696 L 548 696 L 548 480 L 520 480" stroke="#4F46E5" stroke-width="2" stroke-dasharray="6,4" fill="none" marker-end="url(#arrow-indigo)"/>
+  <rect x="574" y="687" width="142" height="17" rx="4" fill="#FFFFFF" stroke="#C7D2FE"/>
+  <text x="645" y="699" font-size="9.5" font-weight="700" fill="#3730A3" text-anchor="middle">Deploy SSH (main)</text>
+
+  <path d="M 876 816 L 910 816 L 910 696 L 1402 696 L 1402 754" stroke="#4F46E5" stroke-width="2" stroke-dasharray="6,4" fill="none" marker-end="url(#arrow-indigo)"/>
+  <rect x="1084" y="687" width="146" height="17" rx="4" fill="#FFFFFF" stroke="#C7D2FE"/>
+  <text x="1157" y="699" font-size="9.5" font-weight="700" fill="#3730A3" text-anchor="middle">Deploy QA (develop)</text>
+
+  <!-- ================= LEGEND FOOTER ================= -->
+  <rect x="36" y="914" width="1528" height="84" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="58" y="942" font-size="12.5" font-weight="700" fill="#0F172A">SIMBOLOGÍA Y CONVENCIONES (GUÍA DE INFRAESTRUCTURA):</text>
+
+  <!-- Row 1: Connection lines -->
+  <line x1="58" y1="968" x2="100" y2="968" stroke="#0284C7" stroke-width="2.5" marker-end="url(#arrow-blue)"/>
+  <text x="112" y="972" font-size="11.5" fill="#334155">Tráfico cifrado HTTPS / TLS 1.3 (Puerto 443 / S3)</text>
+
+  <line x1="406" y1="968" x2="448" y2="968" stroke="#059669" stroke-width="2.5" marker-end="url(#arrow-green)"/>
+  <text x="460" y="972" font-size="11.5" fill="#334155">Red interna Docker (REST / Redis)</text>
+
+  <line x1="686" y1="968" x2="728" y2="968" stroke="#7C3AED" stroke-width="2.5" marker-end="url(#arrow-purple)"/>
+  <text x="740" y="972" font-size="11.5" fill="#334155">VPC privada (MySQL TLS :3306)</text>
+
+  <line x1="956" y1="968" x2="998" y2="968" stroke="#4F46E5" stroke-width="2.5" stroke-dasharray="6,4" marker-end="url(#arrow-indigo)"/>
+  <text x="1010" y="972" font-size="11.5" fill="#334155">Flujo CI/CD y Despliegue (Actions + SonarQube)</text>
+
+  <!-- Zone Swatches on right -->
+  <rect x="1312" y="928" width="14" height="14" rx="3" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.5"/>
+  <text x="1332" y="939" font-size="11" fill="#334155">Perímetro / Staging</text>
+
+  <rect x="1450" y="928" width="14" height="14" rx="3" fill="#ECFDF5" stroke="#10B981" stroke-width="1.5"/>
+  <text x="1470" y="939" font-size="11" fill="#334155">Producción</text>
+
+  <rect x="1312" y="958" width="14" height="14" rx="3" fill="#F5F3FF" stroke="#7C3AED" stroke-width="1.5"/>
+  <text x="1332" y="969" font-size="11" fill="#334155">Datos Aislados</text>
+
+  <rect x="1450" y="958" width="14" height="14" rx="3" fill="#EEF2FF" stroke="#4F46E5" stroke-width="1.5"/>
+  <text x="1470" y="969" font-size="11" fill="#334155">CI/CD Calidad</text>
+</svg>

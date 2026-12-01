@@ -1,0 +1,33 @@
+flowchart TD
+    subgraph P["CAPA DE PRESENTACIÓN (Solo Front-end)"]
+        NXT["Next.js 16 (App Router: SSR Catálogo / CSR Paneles)"]
+        UI["React + TypeScript + Tailwind CSS + shadcn/ui"]
+        NXT --- UI
+    end
+
+    subgraph N["CAPA DE LÓGICA DE NEGOCIO (API REST - Django 5.1 + DRF)"]
+        AUTH["SimpleJWT + Permisos RBAC"]
+        SER["DRF Serializers y Reglas de Negocio"]
+        M1["Módulo Usuarios y Acreditación"]
+        M2["Módulo Catálogo y Ficha Sanitaria"]
+        M3["Motor Matchmaking y Adopciones"]
+        M4["Expediente Clínico y Post-Adopción"]
+        CEL["Celery Worker + Beat (Alertas 30/90/180 días)"]
+        AUD["Signals de Auditoría CRUD"]
+        AUTH --> SER --> M1 & M2 & M3 & M4
+        M1 & M2 & M3 & M4 --> AUD
+    end
+
+    subgraph D["CAPA DE INTEGRACIÓN Y DATOS"]
+        ORM["Django ORM (Transacciones ACID)"]
+        MYSQL[("MySQL 8.4 LTS (InnoDB)")]
+        RED[("Redis 7 (Caché + Cola Celery)")]
+        SPC[("DigitalOcean Spaces (S3: Fotos y Carnés)")]
+        ORM --> MYSQL
+    end
+
+    P -->|"HTTPS / REST JSON"| AUTH
+    M1 & M2 & M3 & M4 --> ORM
+    M2 -->|"Caché Lectura"| RED
+    M4 -->|"Encola Tareas"| RED --> CEL --> ORM
+    M2 & M4 -->|"URLs Prefirmadas (boto3)"| SPC

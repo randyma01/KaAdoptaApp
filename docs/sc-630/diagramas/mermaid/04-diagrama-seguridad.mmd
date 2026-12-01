@@ -1,0 +1,9 @@
+flowchart LR
+    U["Usuario (Adoptante / Albergue / Veterinaria / Admin)"] -->|"HTTPS TLS 1.3"| CF["Cloudflare WAF + SSL + Rate Limit"]
+    CF -->|"JWT + Cookie HttpOnly"| DRF["Django REST Auth + Permisos RBAC"]
+    DRF -->|"Verifica Token, Rol y Acreditación"| CHK{"¿Acceso autorizado?"}
+    CHK -->|"No"| ERR["HTTP 401 / 403 + Log de Seguridad"]
+    CHK -->|"Sí"| VAL["DRF Serializer (Validación + Anti-XSS/SQLi)"]
+    VAL -->|"transaction.atomic()"| DB[("MySQL 8.4 LTS (Cifrado AES-256)")]
+    VAL -->|"Django Signal (Inmutable)"| LOG[("Tabla audit_logs")]
+    VAL -->|"URL Prefirmada (15 min)"| SPC[("DO Spaces Privado")]

@@ -1,0 +1,82 @@
+classDiagram
+    class Usuario {
+        +Long id
+        +String cedula
+        +String nombreCompleto
+        +String correo
+        +String passwordHash
+        +Rol rol
+        +Boolean verificado
+        +autenticar() Boolean
+        +actualizarPerfil() void
+    }
+
+    class EntidadAcreditada {
+        +Long id
+        +String tipoEntidad
+        +String cedulaJuridicaOCodigo
+        +String estadoAcreditacion
+        +solicitarAcreditacion() void
+        +aprobarAcreditacion() void
+    }
+
+    class Mascota {
+        +Long id
+        +String nombre
+        +String especie
+        +Int edadMeses
+        +String tamano
+        +String provincia
+        +String estadoAdopcion
+        +String slugCompartible
+        +publicarFicha() void
+        +generarEnlaceSocial() String
+    }
+
+    class ExpedienteClinico {
+        +Long id
+        +Boolean castrado
+        +Boolean vacunado
+        +Boolean desparasitado
+        +DateTime fechaTransferencia
+        +registrarProcedimiento() void
+        +transferirCustodia(adoptanteId) void
+    }
+
+    class SolicitudAdopcion {
+        +Long id
+        +Decimal puntajeAfinidad
+        +String estado
+        +DateTime fechaCreacion
+        +calcularAfinidad() Decimal
+        +cambiarEstado(nuevoEstado) void
+    }
+
+    class SeguimientoPostAdopcion {
+        +Long id
+        +Int hitoDias
+        +String urlEvidencia
+        +String estadoRevision
+        +Date fechaLimite
+        +cargarEvidencia(archivo) void
+        +validarEvidencia() void
+    }
+
+    class BitacoraAuditoria {
+        +Long id
+        +String tablaAfectada
+        +Long registroId
+        +String accion
+        +JSON datosAnteriores
+        +JSON datosNuevos
+        +DateTime fechaHora
+        +registrarEvento() void
+    }
+
+    Usuario "1" -- "0..1" EntidadAcreditada : representa
+    EntidadAcreditada "1" -- "0..*" Mascota : publica
+    Mascota "1" -- "1" ExpedienteClinico : posee
+    Usuario "1" -- "0..*" SolicitudAdopcion : envia
+    Mascota "1" -- "0..*" SolicitudAdopcion : recibe
+    SolicitudAdopcion "1" -- "0..*" SeguimientoPostAdopcion : programa
+    Usuario "1" -- "0..*" BitacoraAuditoria : genera

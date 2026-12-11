@@ -1,0 +1,99 @@
+[
+  {
+    "id": "EXP-001",
+    "codigoCarne": "CARNE-CR-2026-001",
+    "mascotaId": "PET-001",
+    "mascotaNombre": "Luna",
+    "especie": "Perro",
+    "microchip": "CR-900118002451001",
+    "clinicaNombre": "Clínica Veterinaria Escazú Integral",
+    "veterinarioResponsable": "Dr. Carlos Andrés Vargas Mora",
+    "codigoCmv": "CMV-4821",
+    "castrado": true,
+    "fechaCastracion": "2026-10-02",
+    "desparasitacionVigente": true,
+    "ultimaDesparasitacion": "2026-11-18",
+    "alergiasOCondiciones": "Sin alergias conocidas. Dieta estándar para adulto mediano.",
+    "vacunas": [
+      {
+        "nombre": "Séxtuple Canina (DHPPL+C)",
+        "fechaAplicacion": "2026-11-18",
+        "proximaDosis": "2027-11-18",
+        "lote": "CR-VAX-8821"
+      },
+      {
+        "nombre": "Antirrábica Certificado SENASA",
+        "fechaAplicacion": "2026-11-18",
+        "proximaDosis": "2027-11-18",
+        "lote": "CR-RAB-4109"
+      }
+    ],
+    "estadoTransferencia": "En Entidad",
+    "propietarioActual": "Territorio de Zaguates Costa Rica"
+  },
+  {
+    "id": "EXP-002",
+    "codigoCarne": "CARNE-CR-2026-002",
+    "mascotaId": "PET-002",
+    "mascotaNombre": "Milo",
+    "especie": "Gato",
+    "microchip": "CR-900118002451002",
+    "clinicaNombre": "Clínica Veterinaria Escazú Integral",
+    "veterinarioResponsable": "Dr. Carlos Andrés Vargas Mora",
+    "codigoCmv": "CMV-4821",
+    "castrado": true,
+    "fechaCastracion": "2026-10-20",
+    "desparasitacionVigente": true,
+    "ultimaDesparasitacion": "2026-11-22",
+    "alergiasOCondiciones": "Pruebas FIV/FeLV negativas. Apto para convivencia con otros gatos vacunados.",
+    "vacunas": [
+      {
+        "nombre": "Triple Felina (FVRCP)",
+        "fechaAplicacion": "2026-11-22",
+        "proximaDosis": "2027-11-22",
+        "lote": "CR-FEL-3310"
+      },
+      {
+        "nombre": "Antirrábica Felina",
+        "fechaAplicacion": "2026-11-22",
+        "proximaDosis": "2027-11-22",
+        "lote": "CR-RAB-4152"
+      }
+    ],
+    "estadoTransferencia": "En Entidad",
+    "propietarioActual": "Refugio Animal de Costa Rica"
+  },
+  {
+    "id": "EXP-003",
+    "codigoCarne": "CARNE-CR-2026-006",
+    "mascotaId": "PET-006",
+    "mascotaNombre": "Coco",
+    "especie": "Perro",
+    "microchip": "CR-900118002451006",
+    "clinicaNombre": "Hospital Veterinario del Este",
+    "veterinarioResponsable": "Dra. Valeria Quesada Fonseca",
+    "codigoCmv": "CMV-5190",
+    "castrado": true,
+    "fechaCastracion": "2026-10-12",
+    "desparasitacionVigente": true,
+    "ultimaDesparasitacion": "2026-10-15",
+    "alergiasOCondiciones": "Ninguna. Control de crecimiento óptimo.",
+    "vacunas": [
+      {
+        "nombre": "Séxtuple Cachorro (Refuerzo Final)",
+        "fechaAplicacion": "2026-10-15",
+        "proximaDosis": "2027-10-15",
+        "lote": "CR-VAX-7912"
+      },
+      {
+        "nombre": "Antirrábica Certificado SENASA",
+        "fechaAplicacion": "2026-10-15",
+        "proximaDosis": "2027-10-15",
+        "lote": "CR-RAB-3990"
+      }
+    ],
+    "estadoTransferencia": "Transferido al Adoptante",
+    "propietarioActual": "Andrés Felipe Jiménez Mora",
+    "fechaTransferencia": "2026-10-21"
+  }
+]

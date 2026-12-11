@@ -1,0 +1,92 @@
+[
+  {
+    "id": "USR-001",
+    "nombre": "Andrés Felipe Jiménez Mora",
+    "cedula": "1-1482-0394",
+    "correo": "adoptante@kaadopta.cr",
+    "rol": "Adoptante",
+    "verificado": true,
+    "consentimientoLey8968": true,
+    "creadoEn": "2026-10-10",
+    "perfilHogar": {
+      "tipoVivienda": "Casa con patio",
+      "patioCercado": true,
+      "horasDisponiblesDia": 4,
+      "tieneNinos": false,
+      "tieneOtrasMascotas": false,
+      "experiencia": "Intermedia",
+      "provincia": "San José",
+      "canton": "Montes de Oca",
+      "telefono": "8845-2190"
+    }
+  },
+  {
+    "id": "USR-002",
+    "nombre": "María Fernanda Solís Rojas",
+    "cedula": "1-1452-0891",
+    "correo": "albergue@kaadopta.cr",
+    "rol": "Organizacion_Albergue",
+    "verificado": true,
+    "consentimientoLey8968": true,
+    "entidadId": "ENT-001",
+    "entidadNombre": "Territorio de Zaguates Costa Rica",
+    "creadoEn": "2026-09-15",
+    "perfilHogar": {
+      "tipoVivienda": "Finca / Zona rural",
+      "patioCercado": true,
+      "horasDisponiblesDia": 8,
+      "tieneNinos": false,
+      "tieneOtrasMascotas": true,
+      "experiencia": "Avanzada",
+      "provincia": "Heredia",
+      "canton": "Santa Bárbara",
+      "telefono": "8721-3304"
+    }
+  },
+  {
+    "id": "USR-003",
+    "nombre": "Dr. Carlos Andrés Vargas Mora",
+    "cedula": "2-0651-0412",
+    "correo": "veterinaria@kaadopta.cr",
+    "rol": "Clinica_Veterinaria",
+    "verificado": true,
+    "consentimientoLey8968": true,
+    "entidadId": "ENT-004",
+    "entidadNombre": "Clínica Veterinaria Escazú Integral",
+    "codigoProfesional": "CMV-4821",
+    "creadoEn": "2026-09-20",
+    "perfilHogar": {
+      "tipoVivienda": "Casa con patio",
+      "patioCercado": true,
+      "horasDisponiblesDia": 5,
+      "tieneNinos": true,
+      "tieneOtrasMascotas": true,
+      "experiencia": "Avanzada",
+      "provincia": "San José",
+      "canton": "Escazú",
+      "telefono": "2289-4510"
+    }
+  },
+  {
+    "id": "USR-004",
+    "nombre": "Diego Esteban Salas Navarro",
+    "cedula": "2-0694-0518",
+    "correo": "admin@kaadopta.cr",
+    "rol": "Administrador",
+    "verificado": true,
+    "consentimientoLey8968": true,
+    "entidadNombre": "SenTech Costa Rica S.A.",
+    "creadoEn": "2026-09-01",
+    "perfilHogar": {
+      "tipoVivienda": "Apartamento",
+      "patioCercado": false,
+      "horasDisponiblesDia": 3,
+      "tieneNinos": false,
+      "tieneOtrasMascotas": false,
+      "experiencia": "Intermedia",
+      "provincia": "Alajuela",
+      "canton": "Alajuela",
+      "telefono": "8910-6722"
+    }
+  }
+]

@@ -1,0 +1,65 @@
+{
+  "campanas": [
+    {
+      "id": "CAMP-001",
+      "titulo": "Jornada de Castración a Bajo Costo — Heredia Centro",
+      "categoria": "Castración",
+      "organizador": "Albergue Patitas de Heredia",
+      "provincia": "Heredia",
+      "lugar": "Salón Comunal de San Francisco, Heredia",
+      "fecha": "2026-12-19",
+      "cuposDisponibles": 24,
+      "descripcion": "Castración quirúrgica con veterinarios colegiados (CMV) para perros y gatos. Incluye analgésico postoperatorio."
+    },
+    {
+      "id": "CAMP-002",
+      "titulo": "Feria de Adopción Responsable con Carné Digital",
+      "categoria": "Jornada de Adopción",
+      "organizador": "Territorio de Zaguates Costa Rica",
+      "provincia": "San José",
+      "lugar": "Parque del Este, Montes de Oca",
+      "fecha": "2026-12-20",
+      "cuposDisponibles": 60,
+      "descripcion": "Conoce a las mascotas acreditadas en persona y realiza tu evaluación de afinidad directa con el equipo del albergue."
+    },
+    {
+      "id": "CAMP-003",
+      "titulo": "Taller Ciudadano: Ley N.° 7451 y Tenencia Responsable",
+      "categoria": "Educación",
+      "organizador": "Refugio Animal de Costa Rica",
+      "provincia": "Cartago",
+      "lugar": "Centro Cívico por la Paz, Cartago",
+      "fecha": "2026-12-27",
+      "cuposDisponibles": 45,
+      "descripcion": "Charla abierta sobre obligaciones legales, protocolos de denuncia ante maltrato y prevención del abandono."
+    }
+  ],
+  "reportes": [
+    {
+      "id": "REP-2026-014",
+      "codigo": "DEN-CR-014",
+      "tipo": "Camada en riesgo",
+      "urgencia": "Alta",
+      "provincia": "San José",
+      "canton": "Desamparados",
+      "ubicacionExacta": "200 metros sur del parque central, lote baldío junto a parada de buses",
+      "descripcion": "Madre mestiza con cuatro cachorros expuestos a la lluvia. Vecinos les dejan agua, requieren rescate y valoración veterinaria.",
+      "reportadoPor": "Vecino verificado (Montes de Oca)",
+      "fecha": "2026-12-07",
+      "estado": "En Atención"
+    },
+    {
+      "id": "REP-2026-015",
+      "codigo": "DEN-CR-015",
+      "tipo": "Abandono en vía pública",
+      "urgencia": "Media",
+      "provincia": "Heredia",
+      "canton": "Santo Domingo",
+      "ubicacionExacta": "Cercanías de la iglesia de San Miguel, acera norte",
+      "descripcion": "Perro adulto mediano con collar desgastado, dócil, lleva dos días deambulando por la zona.",
+      "reportadoPor": "Andrés Felipe Jiménez Mora",
+      "fecha": "2026-12-08",
+      "estado": "Recibido"
+    }
+  ]
+}

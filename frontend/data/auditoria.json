@@ -1,0 +1,52 @@
+[
+  {
+    "id": "AUD-001",
+    "usuario": "Diego Esteban Salas Navarro",
+    "rol": "Administrador",
+    "tablaAfectada": "entidades_acreditadas",
+    "registroId": "ENT-001",
+    "accion": "UPDATE",
+    "detalle": "Acreditación institucional aprobada tras verificación de personería jurídica y registro SENASA.",
+    "fechaHora": "2026-09-14 10:15:00"
+  },
+  {
+    "id": "AUD-002",
+    "usuario": "Dr. Carlos Andrés Vargas Mora",
+    "rol": "Clinica_Veterinaria",
+    "tablaAfectada": "expedientes_clinicos",
+    "registroId": "EXP-001",
+    "accion": "CREATE",
+    "detalle": "Certificación de esquema vacunal y castración para Luna (PET-001).",
+    "fechaHora": "2026-11-18 14:42:10"
+  },
+  {
+    "id": "AUD-003",
+    "usuario": "María Fernanda Solís Rojas",
+    "rol": "Organizacion_Albergue",
+    "tablaAfectada": "mascotas",
+    "registroId": "PET-001",
+    "accion": "CREATE",
+    "detalle": "Publicación oficial de Luna en catálogo público con ficha sanitaria verificada.",
+    "fechaHora": "2026-11-20 09:05:33"
+  },
+  {
+    "id": "AUD-004",
+    "usuario": "Daniela Chaves Ugalde",
+    "rol": "Organizacion_Albergue",
+    "tablaAfectada": "solicitudes_adopcion",
+    "registroId": "SOL-2026-003",
+    "accion": "UPDATE",
+    "detalle": "Solicitud aprobada y transferencia atómica de expediente EXP-003 al adoptante.",
+    "fechaHora": "2026-10-21 16:28:49"
+  },
+  {
+    "id": "AUD-005",
+    "usuario": "Daniela Chaves Ugalde",
+    "rol": "Organizacion_Albergue",
+    "tablaAfectada": "seguimientos_post_adopcion",
+    "registroId": "SEG-001",
+    "accion": "UPDATE",
+    "detalle": "Evidencia de seguimiento a los 30 días de Coco revisada y aprobada.",
+    "fechaHora": "2026-11-19 11:30:12"
+  }
+]

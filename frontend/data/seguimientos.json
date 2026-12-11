@@ -1,0 +1,42 @@
+[
+  {
+    "id": "SEG-001",
+    "solicitudId": "SOL-2026-003",
+    "mascotaId": "PET-006",
+    "mascotaNombre": "Coco",
+    "mascotaImagen": "https://live.staticflickr.com/4002/4259821382_f09a2806ec_b.jpg",
+    "adoptanteNombre": "Andrés Felipe Jiménez Mora",
+    "entidadNombre": "Albergue Patitas de Heredia",
+    "hitoDias": 30,
+    "fechaLimite": "2026-11-20",
+    "estado": "Aprobado",
+    "comentarioAdoptante": "Coco se adaptó excelente al hogar, come muy bien su alimento de cachorro y ya duerme tranquilo toda la noche.",
+    "archivoEvidencia": "evidencia-coco-dia-30.jpg",
+    "fechaCarga": "2026-11-18",
+    "revisionEntidad": "Excelente adaptación y peso saludable. Seguimiento de 30 días aprobado."
+  },
+  {
+    "id": "SEG-002",
+    "solicitudId": "SOL-2026-003",
+    "mascotaId": "PET-006",
+    "mascotaNombre": "Coco",
+    "mascotaImagen": "https://live.staticflickr.com/4002/4259821382_f09a2806ec_b.jpg",
+    "adoptanteNombre": "Andrés Felipe Jiménez Mora",
+    "entidadNombre": "Albergue Patitas de Heredia",
+    "hitoDias": 90,
+    "fechaLimite": "2027-01-19",
+    "estado": "Pendiente"
+  },
+  {
+    "id": "SEG-003",
+    "solicitudId": "SOL-2026-003",
+    "mascotaId": "PET-006",
+    "mascotaNombre": "Coco",
+    "mascotaImagen": "https://live.staticflickr.com/4002/4259821382_f09a2806ec_b.jpg",
+    "adoptanteNombre": "Andrés Felipe Jiménez Mora",
+    "entidadNombre": "Albergue Patitas de Heredia",
+    "hitoDias": 180,
+    "fechaLimite": "2027-04-19",
+    "estado": "Pendiente"
+  }
+]

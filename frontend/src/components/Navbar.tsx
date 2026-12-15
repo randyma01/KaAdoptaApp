@@ -58,7 +58,7 @@ export function Navbar() {
             <span className="mt-0.5 text-[11px] font-bold uppercase tracking-[0.18em] text-[#9A5508]">
               Costa Rica
             </span>
-            <span className="sr-only"> — Ir al inicio</span>
+            <span className="sr-only">: Ir al inicio</span>
           </span>
         </Link>
 

@@ -29,11 +29,11 @@ export function Footer() {
             <div className="mt-6 flex flex-wrap gap-6 text-sm font-medium text-[#E8F3EE]">
               <span className="inline-flex items-center gap-2 border-l-2 border-[#E5983B] pl-3">
                 <Scale className="h-4 w-4 text-[#F5C27B]" strokeWidth={1.75} aria-hidden="true" />
-                Ley N.° 7451 — Bienestar Animal
+                Ley N.° 7451: Bienestar Animal
               </span>
               <span className="inline-flex items-center gap-2 border-l-2 border-[#E5983B] pl-3">
                 <ShieldCheck className="h-4 w-4 text-[#F5C27B]" strokeWidth={1.75} aria-hidden="true" />
-                Ley N.° 8968 — Protección de Datos
+                Ley N.° 8968: Protección de Datos
               </span>
             </div>
           </div>

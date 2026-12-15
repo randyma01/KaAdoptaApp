@@ -28,12 +28,12 @@ const PROVINCIAS = [
 ];
 
 const FOTOS_GALERIA = [
-  { label: "Perro dorado (CC BY — Openverse)", path: "https://live.staticflickr.com/2873/12874964595_b0e6331b3a_b.jpg" },
-  { label: "Gato atigrado (Dominio Público — Openverse)", path: "https://live.staticflickr.com/65535/55501216599_06712f0848_b.jpg" },
-  { label: "Perro café mestizo (CC0 — Openverse)", path: "https://live.staticflickr.com/568/20897835243_25b8d15a52_b.jpg" },
-  { label: "Gato blanco y gris (CC BY — Openverse)", path: "https://live.staticflickr.com/8465/8106668154_2d44625fb5_b.jpg" },
-  { label: "Pastor mestizo (CC BY — Wikimedia Commons)", path: "https://upload.wikimedia.org/wikipedia/commons/0/0c/Deutscher_Sch%C3%A4ferhund-_portrait.JPG" },
-  { label: "Cachorro pequeño (CC BY — Openverse)", path: "https://live.staticflickr.com/4002/4259821382_f09a2806ec_b.jpg" },
+  { label: "Perro dorado (CC BY: Openverse)", path: "https://live.staticflickr.com/2873/12874964595_b0e6331b3a_b.jpg" },
+  { label: "Gato atigrado (Dominio Público: Openverse)", path: "https://live.staticflickr.com/65535/55501216599_06712f0848_b.jpg" },
+  { label: "Perro café mestizo (CC0: Openverse)", path: "https://live.staticflickr.com/568/20897835243_25b8d15a52_b.jpg" },
+  { label: "Gato blanco y gris (CC BY: Openverse)", path: "https://live.staticflickr.com/8465/8106668154_2d44625fb5_b.jpg" },
+  { label: "Pastor mestizo (CC BY: Wikimedia Commons)", path: "https://upload.wikimedia.org/wikipedia/commons/0/0c/Deutscher_Sch%C3%A4ferhund-_portrait.JPG" },
+  { label: "Cachorro pequeño (CC BY: Openverse)", path: "https://live.staticflickr.com/4002/4259821382_f09a2806ec_b.jpg" },
 ];
 
 export default function NuevaMascotaPage() {

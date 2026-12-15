@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   description:
     "Plataforma digital costarricense para la adopción formal, verificación sanitaria veterinaria, afinidad de hogar y seguimiento post-adopción conforme a las Leyes N.° 7451 y N.° 8968.",
   openGraph: {
-    title: "KàAdopta Mascotas — Adopción Responsable en Costa Rica",
+    title: "KàAdopta Mascotas: Adopción Responsable en Costa Rica",
     description:
       "Conecta con albergues y clínicas veterinarias acreditadas. Expediente clínico digital y afinidad real para tu hogar.",
     locale: "es_CR",

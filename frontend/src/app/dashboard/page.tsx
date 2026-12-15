@@ -139,7 +139,7 @@ export default function DashboardHomePage() {
               >
                 <div>
                   <p className="font-heading text-lg font-extrabold text-[#0F3D2E]">
-                    {sol.mascotaNombre} — {sol.adoptanteNombre}
+                    {sol.mascotaNombre}: {sol.adoptanteNombre}
                   </p>
                   <p className="text-sm font-semibold text-[#475569]">
                     {sol.codigoTrazabilidad} · Afinidad {sol.puntajeAfinidad} %
@@ -211,13 +211,13 @@ export default function DashboardHomePage() {
         </div>
       </section>
 
-      {/* BITÁCORA DE AUDITORÍA (DN01 Sección 4.2 — 5 tablas críticas) */}
+      {/* BITÁCORA DE AUDITORÍA (DN01 Sección 4.2: 5 tablas críticas) */}
       <section className="rounded-2xl border-2 border-[#CBD5E1] bg-white p-6">
         <div className="flex items-center gap-3">
           <ShieldAlert className="h-6 w-6 text-[#1B6B50]" strokeWidth={1.75} aria-hidden="true" />
           <div>
             <h2 className="font-heading text-2xl font-extrabold text-[#0F3D2E]">
-              Bitácora de Auditoría — Ley N.° 8968
+              Bitácora de Auditoría: Ley N.° 8968
             </h2>
             <p className="text-sm font-semibold text-[#475569]">
               Registro inmutable de acciones CREATE y UPDATE sobre las cinco tablas críticas.

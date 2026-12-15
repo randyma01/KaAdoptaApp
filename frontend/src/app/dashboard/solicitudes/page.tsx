@@ -68,7 +68,7 @@ export default function SolicitudesPage() {
                       {sol.codigoTrazabilidad} · {sol.entidadNombre}
                     </p>
                     <h2 className="font-heading text-2xl font-extrabold text-[#0F3D2E]">
-                      {sol.mascotaNombre} — Solicitante: {sol.adoptanteNombre}
+                      {sol.mascotaNombre}: Solicitante: {sol.adoptanteNombre}
                     </h2>
                   </div>
 

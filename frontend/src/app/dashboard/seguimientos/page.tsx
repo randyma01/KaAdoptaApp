@@ -103,7 +103,7 @@ export default function SeguimientosPage() {
                       Hito de {seg.hitoDias} días · Fecha límite: {seg.fechaLimite}
                     </p>
                     <h2 className="font-heading text-2xl font-extrabold text-[#0F3D2E]">
-                      {seg.mascotaNombre} — Adoptante: {seg.adoptanteNombre}
+                      {seg.mascotaNombre}: Adoptante: {seg.adoptanteNombre}
                     </h2>
                     <p className="text-sm font-semibold text-[#475569]">
                       Entidad fiscalizadora: {seg.entidadNombre}

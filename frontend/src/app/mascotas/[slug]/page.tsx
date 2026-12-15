@@ -24,7 +24,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   }
 
   return {
-    title: `${mascota.nombre} (${mascota.raza}) en Adopción — ${mascota.provincia}`,
+    title: `${mascota.nombre} (${mascota.raza}) en Adopción: ${mascota.provincia}`,
     description: `${mascota.descripcion} Respaldado por ${mascota.entidadNombre}. Vacunación y castración certificadas.`,
     openGraph: {
       title: `Adopta a ${mascota.nombre} en ${mascota.canton}, ${mascota.provincia} | KàAdopta`,

@@ -282,7 +282,7 @@ export default function ComunidadPage() {
                       </span>
                     </div>
                     <p className="mt-2 text-sm font-bold text-[#475569]">
-                      {rep.canton}, {rep.provincia} — {rep.ubicacionExacta}
+                      {rep.canton}, {rep.provincia}: {rep.ubicacionExacta}
                     </p>
                     <p className="mt-2 text-base text-[#334155]">{rep.descripcion}</p>
                     <p className="mt-3 text-xs font-semibold text-[#64748B]">

@@ -180,7 +180,7 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* BENTO GRID ESTILO APPLE — IMPACTO Y TRAZABILIDAD */}
+        {/* BENTO GRID ESTILO APPLE: IMPACTO Y TRAZABILIDAD */}
         <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
           <div className="max-w-3xl">
             <p className="text-sm font-bold uppercase tracking-[0.16em] text-[#9A5508]">

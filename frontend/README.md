@@ -1,4 +1,4 @@
-# KàAdopta Mascotas — Capa de Presentación (DN02)
+# KàAdopta Mascotas: Capa de Presentación (DN02)
 
 Capa de presentación web de **KàAdopta Mascotas** (Proyecto Integrador #5 · SC-630 · Grupo G16 · Universidad Fidélitas), alineada 100 % a los requerimientos (`AN01`) y al Documento de Arquitectura (`DN01`).
 

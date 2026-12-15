@@ -1,7 +1,7 @@
 # 🐾 KàAdopta Mascotas
 
 > **Plataforma Web para la Adopción Responsable, Verificación Sanitaria y Seguimiento Post-Adopción en Costa Rica**  
-> Proyecto integrador de los cursos **[SC-630] Análisis y Modelado de Requerimientos**, **[SC-702] Diseño y Desarrollo de Sistemas** y **[SC-830] Ingeniería de Software** — Universidad Fidélitas (Grupo G16).
+> Proyecto integrador de los cursos **[SC-630] Análisis y Modelado de Requerimientos**, **[SC-702] Diseño y Desarrollo de Sistemas** y **[SC-830] Ingeniería de Software**: Universidad Fidélitas (Grupo G16).
 
 [![Next.js](https://img.shields.io/badge/Next.js-16-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://nextjs.org)
 [![React](https://img.shields.io/badge/React-19-149ECA?style=for-the-badge&logo=react&logoColor=white)](https://react.dev)
@@ -51,9 +51,9 @@ La plataforma resuelve esta brecha articulando **7 módulos funcionales** y **4 
 
 | Integrante | Rol en el Proyecto |
 | :--- | :--- |
-| **Randy Alejandro Martínez Sandí** | Arquitectura (`DN01` Secciones 4–5), CI/CD, GitHub Projects y Capa de Presentación (`DN02`) |
-| **José Ricardo Alfaro Quesada** | Análisis de Requerimientos (`AN01`), Arquitectura (`DN01` Secciones 1–3) y Documentación |
-| **Profesora Rita Robles Loaiza** | Facilitadora del curso `SC-630` — Universidad Fidélitas |
+| **Randy Alejandro Martínez Sandí** | Arquitectura (`DN01` Secciones 4 y 5), CI/CD, GitHub Projects y Capa de Presentación (`DN02`) |
+| **José Ricardo Alfaro Quesada** | Análisis de Requerimientos (`AN01`), Arquitectura (`DN01` Secciones 1 a 3) y Documentación |
+| **Profesora Rita Robles Loaiza** | Facilitadora del curso `SC-630`: Universidad Fidélitas |
 
 ---
 
@@ -193,7 +193,7 @@ KaAdoptaApp/
 ## 🔀 Flujo de Trabajo, CI/CD y Convención de Commits
 
 * **Ramas (GitFlow simplificado):** `main` (protegida con Pull Request e historial lineal), `develop` (integración) y ramas por funcionalidad.
-* **Convención de Commits:** [Conventional Commits](https://dev.to/ishanmakadia/git-commit-message-convention-that-you-can-follow-1709) con prefijos semánticos (`feat`, `fix`, `style`, `refactor`, `docs`, `test`, `chore`) y trazabilidad hacia los Issues `#1`–`#13` en **GitHub Projects**.
+* **Convención de Commits:** [Conventional Commits](https://dev.to/ishanmakadia/git-commit-message-convention-that-you-can-follow-1709) con prefijos semánticos (`feat`, `fix`, `style`, `refactor`, `docs`, `test`, `chore`) y trazabilidad hacia los Issues `#1` a `#13` en **GitHub Projects**.
 * **Integración Continua (`.github/workflows/ci.yml`):** Ejecuta automáticamente `yarn install --frozen-lockfile`, `yarn lint`, `yarn tsc --noEmit` y `yarn build` en cada `push` y `pull_request` hacia `develop` y `main`.
 
 ---
